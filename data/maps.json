@@ -1,1 +1,8 @@
-
+{
+  "maps": [
+    {"id": "dust", "name": "Пустыня", "sky": "#e0b878", "floor": "#c9a46a", "wall": "#a8835a", "accent": "#ff9a3c", "fog": "#e8c690", "size": 24},
+    {"id": "frost", "name": "Ледник", "sky": "#a9d4ff", "floor": "#dbeaf5", "wall": "#7fa8c9", "accent": "#5ad1ff", "fog": "#cfe6f7", "size": 28},
+    {"id": "neon", "name": "Неон-сити", "sky": "#120a24", "floor": "#1b1330", "wall": "#2a1f4d", "accent": "#ff3cac", "fog": "#1a0d33", "size": 26},
+    {"id": "forest", "name": "Лес", "sky": "#7fb7d6", "floor": "#4f7a3a", "wall": "#3b5c2c", "accent": "#9dff6a", "fog": "#a9cfa0", "size": 30}
+  ]
+}

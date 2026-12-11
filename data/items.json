@@ -1,0 +1,27 @@
+{
+  "items": [
+    {"id": "knife_default", "weapon": "Нож", "name": "Стандарт", "slot": "knife", "rarity": "common", "price": 0, "color": "#8a8f98", "starter": true},
+    {"id": "butterfly_ember", "weapon": "Нож-бабочка", "name": "Жар", "slot": "knife", "rarity": "epic", "price": 900, "color": "#ff5a1f"},
+    {"id": "butterfly_frost", "weapon": "Нож-бабочка", "name": "Иней", "slot": "knife", "rarity": "legendary", "price": 1800, "color": "#5ad1ff"},
+    {"id": "m9_forest", "weapon": "M9 Bayonet", "name": "Лес", "slot": "knife", "rarity": "rare", "price": 500, "color": "#3f8f4f"},
+    {"id": "m9_night", "weapon": "M9 Bayonet", "name": "Ночь", "slot": "knife", "rarity": "epic", "price": 1100, "color": "#3b3f6b"},
+
+    {"id": "gloves_default", "weapon": "Перчатки", "name": "Стандарт", "slot": "gloves", "rarity": "common", "price": 0, "color": "#5b5f66", "starter": true},
+    {"id": "gloves_neon", "weapon": "Спортивные перчатки", "name": "Неон", "slot": "gloves", "rarity": "rare", "price": 400, "color": "#ff3cac"},
+    {"id": "gloves_sand", "weapon": "Водительские перчатки", "name": "Песок", "slot": "gloves", "rarity": "epic", "price": 800, "color": "#c9a46a"},
+
+    {"id": "rifle_default", "weapon": "AK-47", "name": "Стандарт", "slot": "rifle", "rarity": "common", "price": 0, "color": "#6b6f76", "starter": true},
+    {"id": "ak_ember", "weapon": "AK-47", "name": "Жар", "slot": "rifle", "rarity": "rare", "price": 450, "color": "#ff5a1f"},
+    {"id": "ak_pink", "weapon": "AK-47", "name": "Розовый худи", "slot": "rifle", "rarity": "epic", "price": 1000, "color": "#ff8fd0"},
+    {"id": "m4_frost", "weapon": "M4A1", "name": "Иней", "slot": "rifle", "rarity": "rare", "price": 450, "color": "#5ad1ff"},
+
+    {"id": "sniper_default", "weapon": "AWM", "name": "Стандарт", "slot": "sniper", "rarity": "common", "price": 0, "color": "#6b6f76", "starter": true},
+    {"id": "awm_gold", "weapon": "AWM", "name": "Золото", "slot": "sniper", "rarity": "legendary", "price": 2000, "color": "#ffb02e"},
+
+    {"id": "pistol_default", "weapon": "Desert Eagle", "name": "Стандарт", "slot": "pistol", "rarity": "common", "price": 0, "color": "#6b6f76", "starter": true},
+    {"id": "deagle_night", "weapon": "Desert Eagle", "name": "Ночь", "slot": "pistol", "rarity": "rare", "price": 350, "color": "#3b3f6b"},
+
+    {"id": "agent_default", "weapon": "Агент", "name": "Стандарт", "slot": "agent", "rarity": "common", "price": 0, "color": "#8a8f98", "starter": true},
+    {"id": "agent_boykisser", "weapon": "Агент", "name": "Boykisser", "slot": "agent", "rarity": "legendary", "price": 1500, "color": "#ff8fd0"}
+  ]
+}
