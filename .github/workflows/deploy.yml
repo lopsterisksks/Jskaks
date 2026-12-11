@@ -30,7 +30,7 @@ jobs:
           docker run --rm \
             -v "$GITHUB_WORKSPACE:/project" \
             -w /project \
-            barichello/godot-ci:4.3.0 \
+           barichello/godot-ci:4.3  \
             godot --headless --path . --export-release "Web" build/web/index.html
 
       - name: Upload Pages artifact
